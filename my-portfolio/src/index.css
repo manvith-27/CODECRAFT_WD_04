@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html {
+  scroll-behavior: smooth;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-gray-900 text-gray-100; /* dark base */
+  background: linear-gradient(145deg, #1a1a1a, #2a2a2a); /* neo gradient */
+}
+/* 🌑 Neumorphism (Neo) Card */
+.neo-card {
+  background: #1e1e1e; /* dark gray */
+  border-radius: 1rem; /* rounded corners */
+  box-shadow: 8px 8px 16px #141414,
+              -8px -8px 16px #2e2e2e; /* outer shadows */
+  transition: all 0.3s ease-in-out;
+}
+
+.neo-card:hover {
+  box-shadow: 12px 12px 24px #141414,
+              -12px -12px 24px #2e2e2e; /* stronger hover glow */
+  transform: scale(1.02); /* subtle zoom */
+}
